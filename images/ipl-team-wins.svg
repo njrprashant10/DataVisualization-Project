@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="670" viewBox="0 0 1120 670" role="img" aria-labelledby="title desc">
+<title id="title">IPL 2022 match wins by team</title><desc id="desc">Match win counts for ten teams across 74 recorded IPL 2022 matches.</desc>
+<rect width="1120" height="670" fill="#ffffff"/>
+<text x="48" y="52" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#18324A" text-anchor="start">IPL 2022 match wins by team</text>
+<text x="48" y="82" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#667085" text-anchor="start">74 matches | team win totals as recorded in the dataset</text>
+<text x="256" y="132" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#18324A" text-anchor="end">Chennai</text>
+<rect x="270" y="110" width="256.7" height="28" rx="5" fill="#4C78A8"/>
+<text x="536.6666666666667" y="131" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#18324A" text-anchor="start">4</text>
+<text x="256" y="180" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#18324A" text-anchor="end">Mumbai</text>
+<rect x="270" y="158" width="256.7" height="28" rx="5" fill="#4C78A8"/>
+<text x="536.6666666666667" y="179" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#18324A" text-anchor="start">4</text>
+<text x="256" y="228" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#18324A" text-anchor="end">Hyderabad</text>
+<rect x="270" y="206" width="385.0" height="28" rx="5" fill="#4C78A8"/>
+<text x="665.0" y="227" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#18324A" text-anchor="start">6</text>
+<text x="256" y="276" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#18324A" text-anchor="end">Kolkata</text>
+<rect x="270" y="254" width="385.0" height="28" rx="5" fill="#4C78A8"/>
+<text x="665.0" y="275" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#18324A" text-anchor="start">6</text>
+<text x="256" y="324" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#18324A" text-anchor="end">Delhi</text>
+<rect x="270" y="302" width="449.2" height="28" rx="5" fill="#4C78A8"/>
+<text x="729.1666666666667" y="323" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#18324A" text-anchor="start">7</text>
+<text x="256" y="372" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#18324A" text-anchor="end">Punjab</text>
+<rect x="270" y="350" width="449.2" height="28" rx="5" fill="#4C78A8"/>
+<text x="729.1666666666667" y="371" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#18324A" text-anchor="start">7</text>
+<text x="256" y="420" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#18324A" text-anchor="end">Banglore</text>
+<rect x="270" y="398" width="577.5" height="28" rx="5" fill="#4C78A8"/>
+<text x="857.5" y="419" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#18324A" text-anchor="start">9</text>
+<text x="256" y="468" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#18324A" text-anchor="end">Lucknow</text>
+<rect x="270" y="446" width="577.5" height="28" rx="5" fill="#4C78A8"/>
+<text x="857.5" y="467" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#18324A" text-anchor="start">9</text>
+<text x="256" y="516" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#18324A" text-anchor="end">Rajasthan</text>
+<rect x="270" y="494" width="641.7" height="28" rx="5" fill="#4C78A8"/>
+<text x="921.6666666666666" y="515" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#18324A" text-anchor="start">10</text>
+<text x="256" y="564" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#18324A" text-anchor="end">Gujarat</text>
+<rect x="270" y="542" width="770.0" height="28" rx="5" fill="#1F9D8B"/>
+<text x="1050.0" y="563" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#18324A" text-anchor="start">12</text>
+<line x1="270.0" y1="102" x2="270.0" y2="578" stroke="#E8EDF2"/>
+<text x="270.0" y="602" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#667085" text-anchor="middle">0</text>
+<line x1="398.33333333333337" y1="102" x2="398.33333333333337" y2="578" stroke="#E8EDF2"/>
+<text x="398.33333333333337" y="602" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#667085" text-anchor="middle">2</text>
+<line x1="526.6666666666667" y1="102" x2="526.6666666666667" y2="578" stroke="#E8EDF2"/>
+<text x="526.6666666666667" y="602" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#667085" text-anchor="middle">4</text>
+<line x1="655.0" y1="102" x2="655.0" y2="578" stroke="#E8EDF2"/>
+<text x="655.0" y="602" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#667085" text-anchor="middle">6</text>
+<line x1="783.3333333333334" y1="102" x2="783.3333333333334" y2="578" stroke="#E8EDF2"/>
+<text x="783.3333333333334" y="602" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#667085" text-anchor="middle">8</text>
+<line x1="911.6666666666666" y1="102" x2="911.6666666666666" y2="578" stroke="#E8EDF2"/>
+<text x="911.6666666666666" y="602" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#667085" text-anchor="middle">10</text>
+<line x1="1040.0" y1="102" x2="1040.0" y2="578" stroke="#E8EDF2"/>
+<text x="1040.0" y="602" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#667085" text-anchor="middle">12</text>
+<text x="655.0" y="648" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#667085" text-anchor="middle">Matches won</text>
+</svg>

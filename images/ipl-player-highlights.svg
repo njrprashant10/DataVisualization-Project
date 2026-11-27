@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="690" viewBox="0 0 1460 690" role="img" aria-labelledby="title desc">
+<title id="title">Standout IPL batting and bowling records</title><desc id="desc">Highest individual score per batter and best bowling figures per bowler in match-level records.</desc>
+<rect width="1460" height="690" fill="#ffffff"/>
+<text x="48" y="52" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#18324A" text-anchor="start">Standout individual batting and bowling records</text>
+<text x="48" y="82" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#667085" text-anchor="start">Each bar shows a player?s best single-match record in this dataset.</text>
+<text x="80" y="140" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#18324A" text-anchor="start">Highest individual scores</text>
+<text x="300" y="196" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#18324A" text-anchor="end">Quinton de Kock</text>
+<rect x="315" y="175" width="392.0" height="30" rx="5" fill="#1F9D8B"/>
+<text x="717.0" y="196" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#18324A" text-anchor="start">140</text>
+<text x="300" y="251" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#18324A" text-anchor="end">Jos Buttler</text>
+<rect x="315" y="230" width="324.8" height="30" rx="5" fill="#1F9D8B"/>
+<text x="649.8" y="251" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#18324A" text-anchor="start">116</text>
+<text x="300" y="306" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#18324A" text-anchor="end">Rajat Patidar</text>
+<rect x="315" y="285" width="313.6" height="30" rx="5" fill="#1F9D8B"/>
+<text x="638.6" y="306" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#18324A" text-anchor="start">112</text>
+<text x="300" y="361" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#18324A" text-anchor="end">KL Rahul</text>
+<rect x="315" y="340" width="288.4" height="30" rx="5" fill="#1F9D8B"/>
+<text x="613.4" y="361" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#18324A" text-anchor="start">103</text>
+<text x="300" y="416" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#18324A" text-anchor="end">Ruturaj Gaikwad</text>
+<rect x="315" y="395" width="277.2" height="30" rx="5" fill="#1F9D8B"/>
+<text x="602.2" y="416" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#18324A" text-anchor="start">99</text>
+<text x="300" y="471" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#18324A" text-anchor="end">Faf du Plessis</text>
+<rect x="315" y="450" width="268.8" height="30" rx="5" fill="#1F9D8B"/>
+<text x="593.8" y="471" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#18324A" text-anchor="start">96</text>
+<text x="300" y="526" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#18324A" text-anchor="end">Shubman Gill</text>
+<rect x="315" y="505" width="268.8" height="30" rx="5" fill="#1F9D8B"/>
+<text x="593.8" y="526" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#18324A" text-anchor="start">96</text>
+<text x="300" y="581" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#18324A" text-anchor="end">Shivam Dube</text>
+<rect x="315" y="560" width="266.0" height="30" rx="5" fill="#1F9D8B"/>
+<text x="591.0" y="581" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#18324A" text-anchor="start">95</text>
+<text x="770" y="140" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#18324A" text-anchor="start">Best bowling figures</text>
+<text x="990" y="196" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#18324A" text-anchor="end">Jasprit Bumrah</text>
+<rect x="1005" y="175" width="420.0" height="30" rx="5" fill="#F2A541"/>
+<text x="1435.0" y="196" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#18324A" text-anchor="start">5 wkts / 10 runs</text>
+<text x="990" y="251" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#18324A" text-anchor="end">Wanindu Hasaranga</text>
+<rect x="1005" y="230" width="420.0" height="30" rx="5" fill="#F2A541"/>
+<text x="1435.0" y="251" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#18324A" text-anchor="start">5 wkts / 18 runs</text>
+<text x="990" y="306" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#18324A" text-anchor="end">Umran Malik</text>
+<rect x="1005" y="285" width="420.0" height="30" rx="5" fill="#F2A541"/>
+<text x="1435.0" y="306" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#18324A" text-anchor="start">5 wkts / 25 runs</text>
+<text x="990" y="361" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#18324A" text-anchor="end">Yuzvendra Chahal</text>
+<rect x="1005" y="340" width="420.0" height="30" rx="5" fill="#F2A541"/>
+<text x="1435.0" y="361" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#18324A" text-anchor="start">5 wkts / 40 runs</text>
+<text x="990" y="416" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#18324A" text-anchor="end">Andre Russell</text>
+<rect x="1005" y="395" width="336.0" height="30" rx="5" fill="#F2A541"/>
+<text x="1351.0" y="416" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#18324A" text-anchor="start">4 wkts / 5 runs</text>
+<text x="990" y="471" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#18324A" text-anchor="end">Kuldeep Yadav</text>
+<rect x="1005" y="450" width="336.0" height="30" rx="5" fill="#F2A541"/>
+<text x="1351.0" y="471" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#18324A" text-anchor="start">4 wkts / 14 runs</text>
+<text x="990" y="526" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#18324A" text-anchor="end">Mohsin Khan</text>
+<rect x="1005" y="505" width="336.0" height="30" rx="5" fill="#F2A541"/>
+<text x="1351.0" y="526" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#18324A" text-anchor="start">4 wkts / 16 runs</text>
+<text x="990" y="581" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#18324A" text-anchor="end">Kuldeep Sen</text>
+<rect x="1005" y="560" width="336.0" height="30" rx="5" fill="#F2A541"/>
+<text x="1351.0" y="581" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#18324A" text-anchor="start">4 wkts / 20 runs</text>
+</svg>

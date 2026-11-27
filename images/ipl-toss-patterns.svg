@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="500" viewBox="0 0 1120 500" role="img" aria-labelledby="title desc">
+<title id="title">Toss patterns across 74 IPL matches</title><desc id="desc">Toss decisions and counts where toss winner was also match winner.</desc>
+<rect width="1120" height="500" fill="#ffffff"/>
+<text x="48" y="52" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#18324A" text-anchor="start">Toss patterns across 74 matches</text>
+<text x="48" y="82" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#667085" text-anchor="start">Counts describe this dataset; they do not establish that the toss caused a result.</text>
+<text x="80" y="145" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#18324A" text-anchor="start">Toss decision</text>
+<text x="80" y="205" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#667085" text-anchor="start">Field</text>
+<rect x="80" y="219" width="287.0" height="38" rx="6" fill="#1F9D8B"/>
+<text x="381.0" y="246" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#18324A" text-anchor="start">59 (79.7%)</text>
+<text x="80" y="317" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#667085" text-anchor="start">Bat</text>
+<rect x="80" y="331" width="73.0" height="38" rx="6" fill="#F2A541"/>
+<text x="161.0" y="358" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#18324A" text-anchor="start">15 (20.3%)</text>
+<line x1="80" y1="435" x2="440" y2="435" stroke="#E8EDF2"/>
+<text x="590" y="145" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#18324A" text-anchor="start">Toss winner vs. match winner</text>
+<text x="590" y="205" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#667085" text-anchor="start">Same team</text>
+<rect x="590" y="219" width="175.1" height="38" rx="6" fill="#4C78A8"/>
+<text x="776.0" y="246" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#18324A" text-anchor="start">36 (48.6%)</text>
+<text x="590" y="317" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#667085" text-anchor="start">Different team</text>
+<rect x="590" y="331" width="184.9" height="38" rx="6" fill="#B8C6D1"/>
+<text x="786.0" y="358" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#18324A" text-anchor="start">38 (51.4%)</text>
+<line x1="590" y1="435" x2="950" y2="435" stroke="#E8EDF2"/>
+</svg>

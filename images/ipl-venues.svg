@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="490" viewBox="0 0 1280 490" role="img" aria-labelledby="title desc">
+<title id="title">IPL 2022 matches by venue</title><desc id="desc">Match counts grouped by the six venue names in the supplied dataset.</desc>
+<rect width="1280" height="490" fill="#ffffff"/>
+<text x="48" y="52" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#18324A" text-anchor="start">IPL 2022 matches by venue</text>
+<text x="48" y="82" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#667085" text-anchor="start">The dataset is concentrated at four venues in Mumbai and Pune.</text>
+<text x="484" y="153" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#18324A" text-anchor="end">Eden Gardens, Kolkata</text>
+<rect x="500" y="130" width="65.7" height="30" rx="5" fill="#4C78A8"/>
+<text x="575.7142857142857" y="152" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#18324A" text-anchor="start">2</text>
+<text x="484" y="208" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#18324A" text-anchor="end">Narendra Modi Stadium, Ahmedabad</text>
+<rect x="500" y="185" width="65.7" height="30" rx="5" fill="#4C78A8"/>
+<text x="575.7142857142857" y="207" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#18324A" text-anchor="start">2</text>
+<text x="484" y="263" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#18324A" text-anchor="end">Maharashtra Cricket Association Stadium,Pune</text>
+<rect x="500" y="240" width="427.1" height="30" rx="5" fill="#4C78A8"/>
+<text x="937.1428571428571" y="262" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#18324A" text-anchor="start">13</text>
+<text x="484" y="318" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#18324A" text-anchor="end">Brabourne Stadium, Mumbai</text>
+<rect x="500" y="295" width="525.7" height="30" rx="5" fill="#4C78A8"/>
+<text x="1035.7142857142858" y="317" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#18324A" text-anchor="start">16</text>
+<text x="484" y="373" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#18324A" text-anchor="end">Dr DY Patil Sports Academy, Mumbai</text>
+<rect x="500" y="350" width="657.1" height="30" rx="5" fill="#4C78A8"/>
+<text x="1167.142857142857" y="372" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#18324A" text-anchor="start">20</text>
+<text x="484" y="428" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#18324A" text-anchor="end">Wankhede Stadium, Mumbai</text>
+<rect x="500" y="405" width="690.0" height="30" rx="5" fill="#1F9D8B"/>
+<text x="1200.0" y="427" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#18324A" text-anchor="start">21</text>
+<line x1="500.0" y1="122" x2="500.0" y2="448" stroke="#E8EDF2"/>
+<text x="500.0" y="470" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#667085" text-anchor="middle">0</text>
+<line x1="664.2857142857142" y1="122" x2="664.2857142857142" y2="448" stroke="#E8EDF2"/>
+<text x="664.2857142857142" y="470" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#667085" text-anchor="middle">5</text>
+<line x1="828.5714285714286" y1="122" x2="828.5714285714286" y2="448" stroke="#E8EDF2"/>
+<text x="828.5714285714286" y="470" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#667085" text-anchor="middle">10</text>
+<line x1="992.8571428571429" y1="122" x2="992.8571428571429" y2="448" stroke="#E8EDF2"/>
+<text x="992.8571428571429" y="470" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#667085" text-anchor="middle">15</text>
+<line x1="1157.142857142857" y1="122" x2="1157.142857142857" y2="448" stroke="#E8EDF2"/>
+<text x="1157.142857142857" y="470" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#667085" text-anchor="middle">20</text>
+<text x="845.0" y="472" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#667085" text-anchor="middle">Matches hosted</text>
+</svg>
